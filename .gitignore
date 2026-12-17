@@ -1,0 +1,27 @@
+# Local secrets - never commit
+.admin_token
+.usajobs_key
+.env
+.env.*
+*.env
+
+# Databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Aggregated third-party job listings (generated)
+public/jobs.json
+
+# QA screenshots (not referenced by the site)
+public/shots/
+
+# OS / editor / temp files
+.DS_Store
+*.bak
+*.tmp

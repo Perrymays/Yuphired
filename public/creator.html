@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Resume Creator: ATS-Friendly Drafts for $10 | YupHired</title>
+  <meta name="description" content="YupHired&#x27;s AI Resume Creator writes a tailored, ATS-friendly draft from your real experience for $10 one-time. Click now to try it.">
+  <link rel="icon" href="favicon.svg?v=20261129-1335" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="styles.css?v=20261207-2345">
+  <meta name="theme-color" content="#1e3a8a">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://yuphired.com/creator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YupHired">
+  <meta property="og:title" content="AI Resume Creator: ATS-Friendly Drafts for $10 | YupHired">
+  <meta property="og:description" content="YupHired&#x27;s AI Resume Creator writes a tailored, ATS-friendly draft from your real experience for $10 one-time. Click now to try it.">
+  <meta property="og:url" content="https://yuphired.com/creator.html">
+  <meta property="og:image" content="https://yuphired.com/og-image.png?v=20261130-1608">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://yuphired.com/og-image.png?v=20261130-1608">
+  <meta name="twitter:description" content="YupHired&#x27;s AI Resume Creator writes a tailored, ATS-friendly draft from your real experience for $10 one-time. Click now to try it.">
+  <meta name="twitter:title" content="AI Resume Creator: ATS-Friendly Drafts for $10 | YupHired">
+  <!-- Analytics slot: /analytics.js loads GA4 and the Meta Pixel only when GA4_ID and META_PIXEL_ID are set in that file. Both are empty until accounts are provided. -->
+  <script src="/analytics.js?v=20261130-1601" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand-lockup">
+      <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1e3a8a"/><path d="M12 21.2 17.2 26.5 28 14.8" fill="none" stroke="#fde68a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29.2" cy="27.8" r="3" fill="#dc2626"/></svg><span>Yup<b>Hired</b></span></a>
+      <p class="brand-tagline">The Job Board That Says <span class="no-word">“No”</span> to Employer Ghosting</p>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="/#openings">Jobs</a>
+      <a href="match.html">Resume Match</a>
+      <a href="creator.html" aria-current="page">Resume Creator</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="employer.html">For employers</a>
+      <span class="auth-nav" data-auth-nav><a class="auth-link" href="login.html">Sign in</a><a class="btn btn-green btn-sm" href="signup.html">Sign up free</a></span>
+      <a class="btn btn-primary btn-sm" href="employer.html#post">Post a job</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="container page-intro">
+      <p class="crumbs"><a href="/">Home</a> · AI Resume Creator</p>
+      <p class="kicker" style="color:var(--green);font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;margin:0 0 8px">Powered by Grok</p>
+      <h1>Invest in your future</h1>
+      <p class="lead">The AI Resume Creator writes a tailored, ATS-friendly draft from your real experience and a target job — then you review and edit it. <strong>$10 one-time, no subscription.</strong> It will not invent employers, dates, degrees, certifications, or skills. Gaps are flagged instead. YupHired does not guarantee interviews or employment.</p>
+    </div>
+  </div>
+
+  <div class="container creator-wrap">
+    <p class="creator-status" id="creatorStatus" role="status">Checking availability…</p>
+
+    <div id="paywall" hidden>
+      <div class="price-hero">
+        <div>
+          <p class="price-tag">$10 <small>one-time, no subscription</small></p>
+          <h2>Unlock the AI Resume Creator</h2>
+          <p>Pay once, then generate tailored drafts (up to 10 per day, fair use) and download them as text, Word, or PDF. Resume Match stays free.</p>
+          <ul class="price-points">
+            <li>Tailored to a live YupHired job or a job description you paste</li>
+            <li>Uses your real resume or a short guided form — no fabricated experience</li>
+            <li>Optional short cover letter</li>
+            <li>New keyword match score after the draft, using the same free Resume Match scorer</li>
+          </ul>
+          <p id="checkoutNote" class="fine"></p>
+          <div class="cta-actions" style="margin-top:16px">
+            <button class="btn btn-primary" type="button" id="checkoutBtn">Invest in your future — $10</button>
+          </div>
+        </div>
+      </div>
+      <form id="restoreForm" class="restore-box">
+        <h3>Restore access</h3>
+        <p class="fine">Already paid? Enter the email from your receipt. We’ll look up the purchase and restore this browser.</p>
+        <label class="fine" for="restoreEmail">Purchase email</label>
+        <div class="restore-row">
+          <input id="restoreEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <button class="btn btn-ghost" type="submit">Restore access</button>
+        </div>
+      </form>
+      <div class="disclaimer">
+        <strong>Important disclaimer</strong>
+        AI drafts must be reviewed for accuracy before you send them. The creator may miss or misstate details; you are responsible for the final document. YupHired does not guarantee interviews or employment. This is not a professional writing service, legal advice, or career counseling.
+      </div>
+      <p class="fine privacy-note">When you generate a draft, your resume and the job description are sent to xAI (Grok) to write the draft. YupHired does not store your resume. See our <a href="privacy.html">Privacy Policy</a>.</p>
+      <p class="fine">Refunds: if the creator doesn’t work for you, email <a href="mailto:michael.perry@theboaco.com">michael.perry@theboaco.com</a> within 7 days of purchase and we’ll refund the $10 to your original payment method. After 7 days, purchases are final except where the law requires otherwise. Payments are processed by Stripe for TheBOAco LLC, the operator of YupHired; your card statement may show YupFree, our sibling site. See the <a href="terms.html">Terms of Service</a>.</p>
+    </div>
+
+    <div id="studio" hidden>
+      <div class="studio-head">
+        <p class="fine" id="usageLine">Signed in with your purchase.</p>
+        <button class="btn btn-ghost btn-sm" type="button" id="signOutBtn">Use a different purchase</button>
+      </div>
+
+      <div class="input-tabs" role="tablist" aria-label="How you’ll provide your experience">
+        <button type="button" class="tab-btn is-active" id="tabResume" role="tab" aria-selected="true">Existing resume</button>
+        <button type="button" class="tab-btn" id="tabGuided" role="tab" aria-selected="false">Guided form</button>
+      </div>
+
+      <div id="resumePane">
+        <div class="match-box">
+          <h2>Your resume</h2>
+          <div class="file-row">
+            <label class="btn btn-ghost btn-sm" for="resumeFile">Upload a file</label>
+            <input id="resumeFile" type="file" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">
+            <span class="file-name" id="fileName">PDF, Word (.docx), or TXT — or paste below. The file is read in this browser first; it is sent to xAI only when you generate a draft.</span>
+          </div>
+          <label class="fine" for="resumeText">Resume text</label>
+          <textarea id="resumeText" placeholder="Paste your current resume. Do not add experience that isn’t real."></textarea>
+        </div>
+      </div>
+
+      <div id="guidedPane" hidden>
+        <div class="guided-grid">
+          <div class="field"><label for="gName">Full name</label><input id="gName" type="text" autocomplete="name"></div>
+          <div class="field"><label for="gEmail">Email</label><input id="gEmail" type="email" autocomplete="email"></div>
+          <div class="field"><label for="gPhone">Phone</label><input id="gPhone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="gLoc">Location</label><input id="gLoc" type="text" autocomplete="address-level2" placeholder="City, ST"></div>
+        </div>
+        <div class="field"><label for="gSummary">Professional summary</label><textarea id="gSummary" rows="3" placeholder="A short, honest overview of your background."></textarea></div>
+        <div class="field"><label for="gExp">Experience</label><textarea id="gExp" rows="8" placeholder="For each role: job title, employer, dates, and real bullet points. Do not invent jobs or metrics."></textarea></div>
+        <div class="field"><label for="gEdu">Education</label><textarea id="gEdu" rows="3" placeholder="School, degree or program, dates — only what you actually completed or are attending."></textarea></div>
+        <div class="field"><label for="gSkills">Skills</label><textarea id="gSkills" rows="3" placeholder="Skills and tools you actually use."></textarea></div>
+        <div class="field"><label for="gCerts">Certifications (optional)</label><textarea id="gCerts" rows="2" placeholder="Only credentials you hold."></textarea></div>
+      </div>
+
+      <div class="match-box" style="margin-top:18px">
+        <h2>Target job</h2>
+        <div class="job-picker">
+          <label class="fine" for="jobSearch">Pick a live job</label>
+          <input id="jobSearch" type="search" placeholder="Search title, company, or location" autocomplete="off" aria-autocomplete="list">
+          <div id="jobPickerList" class="job-picker-list" hidden></div>
+          <p class="fine" id="jobPicked">Or paste any job description below.</p>
+        </div>
+        <label class="fine" for="jobText">Job description</label>
+        <textarea id="jobText" placeholder="Paste a job description, or pick a live listing above."></textarea>
+      </div>
+
+      <label class="check-row" for="includeCover">
+        <input id="includeCover" type="checkbox" checked>
+        <span>Also draft a short cover letter</span>
+      </label>
+
+      <div class="match-actions builder-ctas">
+        <div class="builder-cta-row" role="group" aria-label="Resume builder actions">
+          <button class="btn btn-primary" type="button" id="generateBtn">Create my tailored draft</button>
+          <button class="btn btn-ghost" type="button" id="checkScoreBtn">Check your score</button>
+        </div>
+        <p class="fine" id="genNote">Your materials are sent to xAI (Grok) only when you create a draft, and are not stored by YupHired. Check your score runs in this browser.</p>
+      </div>
+
+      <section id="newScore" class="pro-block score-in-builder" hidden></section>
+
+      <div id="creatorResults" hidden></div>
+    </div>
+  </div>
+
+  <section id="sample" class="showcase-full alt">
+    <div class="container">
+      <p class="kicker">A real draft from this tool</p>
+      <h2 class="section-title">See what we can do for you</h2>
+      <p class="lead">This is a before-and-after for <strong>Jamie Carter, a fictional sample person</strong> — not a real job seeker, and not a real application. We started with a deliberately plain, duties-only resume, then ran it through the AI Resume Creator (powered by Grok) against a real YupHired listing: Strategic Account Manager at Kinly. The rewritten draft uses only facts from the original resume. YupHired does not guarantee interviews or employment.</p>
+      <div class="showcase-grid">
+        <figure class="showcase-pane">
+          <figcaption>
+            <h3>Before</h3>
+            <p>The original resume, as submitted</p>
+          </figcaption>
+          <div class="showcase-preview">
+            <img src="samples/jamie-carter-original.png?v=20261129-1335" alt="Original sample resume for Jamie Carter, a fictional person, with plain duties-only bullet points and no metrics." width="612" height="792">
+          </div>
+          <p class="showcase-dl"><a class="btn btn-ghost" href="samples/jamie-carter-original.pdf">Download the original PDF</a></p>
+        </figure>
+        <figure class="showcase-pane">
+          <figcaption>
+            <h3>After</h3>
+            <p>The Grok-written draft, same facts</p>
+          </figcaption>
+          <div class="showcase-preview">
+            <img src="samples/jamie-carter-ai.png?v=20261129-1335" alt="AI-written sample resume for Jamie Carter, a fictional person, professionally rewritten from the original with no invented employers, dates, degrees, or skills." width="612" height="792">
+          </div>
+          <p class="showcase-dl"><a class="btn btn-ghost" href="samples/jamie-carter-ai.pdf">Download the AI-written PDF</a></p>
+        </figure>
+      </div>
+      <p class="showcase-note">Grok tightened the wording and grouped skills from the original resume. It did not invent employers, job titles, dates, degrees, certifications, metrics, or tools. For this Kinly account-manager listing, it flagged missing AV/UC industry experience and quota-carrying sales results instead of adding them. Every draft should be reviewed for accuracy before you send it. This sample is not a promise of interviews or a job.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1e3a8a"/><path d="M12 21.2 17.2 26.5 28 14.8" fill="none" stroke="#fde68a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29.2" cy="27.8" r="3" fill="#dc2626"/></svg><span>Yup<b>Hired</b></span></a>
+        <p>Know your worth. Built so you hear back from the employer. YupHired shows pay when the source lists it — and does not guarantee a hire.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/people/YupHired/61597084141154/" target="_blank" rel="noopener" aria-label="YupHired on Facebook">Facebook</a>
+        </div>
+        <!-- Other social profile links (X, LinkedIn) will return here when real YupHired accounts exist. Do not invent handles. -->
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="/#openings">Search jobs</a>
+        <a href="match.html">Resume Match</a>
+        <a href="creator.html">AI Resume Creator</a>
+        <a href="tracker.html">Application tracker</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="employer.html">For employers</a>
+        <a href="about.html">About</a>
+      </div>
+      <div>
+        <h3>More</h3>
+        <a href="/#openings">Browse jobs</a>
+        <a href="/jobs-in/">Jobs by state</a>
+        <a href="/job-types/">Jobs by type</a>
+        <a href="employer.html">Employer dashboard</a>
+        <a href="founding-employers.html">Founding Employers</a>
+        <a href="employer-benefits.html">Employer benefits: earn the badge</a>
+        <a href="guarantee.html">YupHired Guarantee of Service</a>
+        <a href="no-ghosting.html">How our no-ghosting standard works</a>
+        <a href="mailto:michael.perry@theboaco.com">Contact: michael.perry@theboaco.com</a>
+        <a href="https://yupfree.com">YupFree, our sibling site</a>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <p class="fine">Not legal or career advice. Results vary.</p>
+      </div>
+    </div>
+    <div class="legal-line"><img class="boa-logo" src="/theboaco-logo-footer.png" alt="TheBOAco LLC logo" width="109" height="32" loading="lazy"> © 2026 TheBOAco LLC, Texas SOS File No. 6000079578. A sibling of <a href="https://yupfree.com">YupFree</a>. Third-party listings come from their original sources; YupHired does not control them, and you apply on the source or employer site. YupHired does not guarantee employment. This site is not legal or career advice; results vary. Contact: <a href="mailto:michael.perry@theboaco.com">michael.perry@theboaco.com</a>.</div>
+  </div>
+</footer>
+<script src="vendor/pdf.min.js?v=20261129-1335"></script>
+<script src="vendor/mammoth.browser.min.js?v=20261129-1335"></script>
+<script src="match-engine.js?v=20261129-1335"></script>
+<script src="auth.js?v=20261129-1335"></script>
+<script src="app.js?v=20261213-2200"></script>
+<script src="creator.js?v=20261202-1630"></script>
+</body>
+</html>

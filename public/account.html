@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account · YupHired</title>
+  <meta name="description" content="Manage your YupHired account, email preferences and saved data.">
+  <link rel="icon" href="favicon.svg?v=20261129-1335" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="styles.css?v=20261207-2345">
+  <meta name="theme-color" content="#1e3a8a">
+  <link rel="canonical" href="https://yuphired.com/account.html">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YupHired">
+  <meta property="og:title" content="My account · YupHired">
+  <meta property="og:description" content="Manage your YupHired account, email preferences and saved data.">
+  <meta property="og:url" content="https://yuphired.com/account.html">
+  <meta property="og:image" content="https://yuphired.com/og-image.png?v=20261130-1608">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://yuphired.com/og-image.png?v=20261130-1608">
+  <meta name="twitter:description" content="Manage your YupHired account, email preferences and saved data.">
+  <meta name="twitter:title" content="My account · YupHired">
+  <!-- Analytics slot: /analytics.js loads GA4 and the Meta Pixel only when GA4_ID and META_PIXEL_ID are set in that file. Both are empty until accounts are provided. -->
+  <script src="/analytics.js?v=20261130-1601" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand-lockup">
+      <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1e3a8a"/><path d="M12 21.2 17.2 26.5 28 14.8" fill="none" stroke="#fde68a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29.2" cy="27.8" r="3" fill="#dc2626"/></svg><span>Yup<b>Hired</b></span></a>
+      <p class="brand-tagline">The Job Board That Says <span class="no-word">“No”</span> to Employer Ghosting</p>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="/#openings">Jobs</a>
+      <a href="match.html">Resume Match</a>
+      <a href="creator.html">Resume Creator</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="employer.html">For employers</a>
+      <span class="auth-nav" data-auth-nav><a class="auth-link" href="login.html">Sign in</a><a class="btn btn-green btn-sm" href="signup.html">Sign up free</a></span>
+      <a class="btn btn-primary btn-sm" href="employer.html#post">Post a job</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="page-hero">
+    <div class="container page-intro">
+      <p class="crumbs"><a href="/">Home</a> · My account</p>
+      <h1>Your account</h1>
+      <p class="lead">Manage your email preferences, password and saved data.</p>
+    </div>
+  </div>
+  <div class="container auth-wrap auth-single acct-grid">
+    <div id="accountRoot" hidden>
+      <p class="auth-msg is-ok" id="welcome" hidden role="status">Welcome to YupHired! Your free account is ready.</p>
+      <section class="auth-card" aria-labelledby="a-prof">
+        <h2 id="a-prof">Profile</h2>
+        <dl class="acct-dl"><dt>Email</dt><dd id="acct-email"></dd><dt>Member since</dt><dd id="acct-since"></dd><dt>Resume Creator</dt><dd id="acct-creator"></dd><dt>Application tracker</dt><dd>Synced to your account while you are signed in.</dd></dl>
+        <p><button type="button" class="btn btn-ghost btn-sm" data-signout>Sign out</button></p>
+      </section>
+      <section class="auth-card" aria-labelledby="a-mk">
+        <h2 id="a-mk">Email preferences</h2>
+        <form id="mkForm">
+          <label class="check"><input type="checkbox" id="mk-opt"> <span><strong>Email me job tips and YupHired updates</strong><br><span class="fine">Marketing email only. Off by default. You can turn it off here or with the unsubscribe link in any email.</span></span></label>
+          <p class="auth-msg" data-msg role="status"></p>
+          <button class="btn btn-green btn-sm" type="submit">Save preference</button>
+        </form>
+      </section>
+      <section class="auth-card" aria-labelledby="a-pw">
+        <h2 id="a-pw">Change password</h2>
+        <form id="pwForm">
+          <div class="field"><label for="pw-cur">Current password</label><input id="pw-cur" name="current" type="password" autocomplete="current-password" required></div>
+          <div class="field"><label for="pw-new">New password <span class="fine">(10+ characters)</span></label><input id="pw-new" name="next" type="password" autocomplete="new-password" minlength="10" required></div>
+          <p class="auth-msg" data-msg role="alert" tabindex="-1"></p>
+          <button class="btn btn-green btn-sm" type="submit">Update password</button>
+        </form>
+      </section>
+      <section class="auth-card danger" aria-labelledby="a-del">
+        <h2 id="a-del">Delete my account</h2>
+        <form id="delForm">
+          <p class="fine">This permanently deletes your account, synced tracker, linked Resume Creator access and email-list record. Payment records held by Stripe are separate. Enter your password to confirm.</p>
+          <div class="field"><label for="del-pw">Password</label><input id="del-pw" name="password" type="password" autocomplete="current-password" required></div>
+          <p class="auth-msg" data-msg role="alert" tabindex="-1"></p>
+          <button class="btn btn-ghost btn-sm btn-danger" type="submit">Delete my account</button>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1e3a8a"/><path d="M12 21.2 17.2 26.5 28 14.8" fill="none" stroke="#fde68a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29.2" cy="27.8" r="3" fill="#dc2626"/></svg><span>Yup<b>Hired</b></span></a>
+        <p>Know your worth. Built so you hear back from the employer. YupHired shows pay when the source lists it — and does not guarantee a hire.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/people/YupHired/61597084141154/" target="_blank" rel="noopener" aria-label="YupHired on Facebook">Facebook</a>
+        </div>
+        <!-- Other social profile links (X, LinkedIn) will return here when real YupHired accounts exist. Do not invent handles. -->
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="/#openings">Search jobs</a>
+        <a href="match.html">Resume Match</a>
+        <a href="creator.html">AI Resume Creator</a>
+        <a href="tracker.html">Application tracker</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="employer.html">For employers</a>
+        <a href="about.html">About</a>
+      </div>
+      <div>
+        <h3>More</h3>
+        <a href="/#openings">Browse jobs</a>
+        <a href="/jobs-in/">Jobs by state</a>
+        <a href="/job-types/">Jobs by type</a>
+        <a href="employer.html">Employer dashboard</a>
+        <a href="founding-employers.html">Founding Employers</a>
+        <a href="employer-benefits.html">Employer benefits: earn the badge</a>
+        <a href="guarantee.html">YupHired Guarantee of Service</a>
+        <a href="no-ghosting.html">How our no-ghosting standard works</a>
+        <a href="mailto:michael.perry@theboaco.com">Contact: michael.perry@theboaco.com</a>
+        <a href="https://yupfree.com">YupFree, our sibling site</a>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <p class="fine">Not legal or career advice. Results vary.</p>
+      </div>
+    </div>
+    <div class="legal-line"><img class="boa-logo" src="/theboaco-logo-footer.png" alt="TheBOAco LLC logo" width="109" height="32" loading="lazy"> © 2026 TheBOAco LLC, Texas SOS File No. 6000079578. A sibling of <a href="https://yupfree.com">YupFree</a>. Third-party listings come from their original sources; YupHired does not control them, and you apply on the source or employer site. YupHired does not guarantee employment. This site is not legal or career advice; results vary. Contact: <a href="mailto:michael.perry@theboaco.com">michael.perry@theboaco.com</a>.</div>
+  </div>
+</footer>
+<script src="auth.js?v=20261129-1335"></script>
+<script src="app.js?v=20261213-2200"></script>
+</body>
+</html>

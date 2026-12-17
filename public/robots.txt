@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /account.html
+Disallow: /admin.html
+Disallow: /reset.html
+Disallow: /unsubscribe.html
+
+Sitemap: https://yuphired.com/sitemap.xml

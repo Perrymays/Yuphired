@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="YupHired badge, Verified">
+  <title>YupHired badge, Verified</title>
+  <defs>
+    <clipPath id="yhBadgeClipV">
+      <circle cx="60" cy="60" r="46"/>
+    </clipPath>
+  </defs>
+  <!-- Light disc so the mark holds up on dark or light backgrounds -->
+  <circle cx="60" cy="60" r="54" fill="#fffef7"/>
+  <g clip-path="url(#yhBadgeClipV)">
+    <!-- Cute, slightly wobbly hand-drawn ghost, looking startled -->
+    <path fill="#f7f3e8" stroke="#1e3a8a" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round"
+      d="M60.2 23.5
+         C47.5 23.2 36.2 33.5 35.4 47.2
+         C30.2 45.4 22.8 41.8 20.6 46.8
+         C18.3 52.2 25.8 57.4 34.2 57.8
+         C32.8 69.5 33.5 80.2 38.2 88.6
+         C41.4 99.8 49.2 92.6 53.2 91.4
+         C56.6 103.2 65.4 103 68.6 91.6
+         C73.4 93.4 80.6 100.4 84.8 89.2
+         C90.4 80.4 90.8 69.8 88.6 58.2
+         C96.8 58.6 104.4 53.8 102.2 47.6
+         C100.2 42.2 92.6 45.8 87.4 48.2
+         C85.8 33.6 73.2 23.8 60.2 23.5Z"/>
+    <!-- Raised, uneven brows -->
+    <path fill="none" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round"
+      d="M37.5 41.2 C41.2 36.4 47.8 35.2 53.4 38.4"/>
+    <path fill="none" stroke="#1e3a8a" stroke-width="2.7" stroke-linecap="round"
+      d="M67.2 36.8 C72.6 33.6 80.4 35.4 84.2 40.6"/>
+    <!-- Wide round eyes -->
+    <ellipse cx="46.2" cy="52.6" rx="8.6" ry="9.4" fill="#fff" stroke="#1e3a8a" stroke-width="1.7"/>
+    <ellipse cx="72.6" cy="51.6" rx="9" ry="9.8" fill="#fff" stroke="#1e3a8a" stroke-width="1.7"/>
+    <circle cx="46.4" cy="53.4" r="3.35" fill="#1e3a8a"/>
+    <circle cx="72.5" cy="52.5" r="3.5" fill="#1e3a8a"/>
+    <circle cx="44.6" cy="51.2" r="1.15" fill="#fff"/>
+    <circle cx="70.7" cy="50.2" r="1.2" fill="#fff"/>
+    <!-- Open 'O' mouth -->
+    <ellipse cx="59.2" cy="68.4" rx="5.4" ry="6.3" fill="#1e3a8a"/>
+    <ellipse cx="59.2" cy="67.2" rx="2.6" ry="2.4" fill="#314e8a" opacity="0.45"/>
+    <!-- Sweat drops on the clear (upper-right) side -->
+    <path fill="#7dd3fc" stroke="#1e3a8a" stroke-width="1.15" stroke-linejoin="round"
+      d="M88.2 32.5 C88.2 32.5 82.6 41.2 85.8 45.4 C88.6 49 94.4 48.2 96.2 44.2 C98.2 39.8 91.6 33.8 88.2 32.5Z"/>
+    <path fill="#bae6fd" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"
+      d="M98.5 44.8 C98.5 44.8 95.2 50.2 97.2 52.6 C98.8 54.6 102.2 54.2 103.1 51.8 C104.2 49.2 100.4 45.6 98.5 44.8Z"/>
+    <circle cx="86.8" cy="41.6" r="0.9" fill="#fff" opacity="0.85"/>
+  </g>
+  <!-- Classic prohibition ring and slash, slash on top of the ghost -->
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#dc2626" stroke-width="8.5"/>
+  <line x1="32" y1="32" x2="88" y2="88" stroke="#dc2626" stroke-width="8.5" stroke-linecap="round" clip-path="url(#yhBadgeClipV)"/>
+  <circle cx="98" cy="98" r="17" fill="#1e3a8a" stroke="#fffef7" stroke-width="3.5"/>
+  <path d="M89.8 98.4 95.8 104.4 106.6 92.2" fill="none" stroke="#fde68a" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,1911 @@
+[
+{
+"id": "abm",
+"label": "ABM",
+"aliases": [
+"abm",
+"account based marketing",
+"account-based marketing"
+]
+},
+{
+"id": "accessibility",
+"label": "Accessibility",
+"aliases": [
+"a11y",
+"accessibility",
+"inclusive design",
+"wcag"
+]
+},
+{
+"id": "account management",
+"label": "Account Management",
+"aliases": [
+"account executive",
+"account management",
+"account manager",
+"enterprise account",
+"kam",
+"key account",
+"key account manager"
+]
+},
+{
+"id": "accounting",
+"label": "Accounting",
+"aliases": [
+"accountant",
+"accounting",
+"general ledger",
+"gl"
+]
+},
+{
+"id": "accounts payable",
+"label": "Accounts Payable",
+"aliases": [
+"a/p",
+"accounts payable",
+"ap"
+]
+},
+{
+"id": "accounts receivable",
+"label": "Accounts Receivable",
+"aliases": [
+"a/r",
+"accounts receivable",
+"ar"
+]
+},
+{
+"id": "acls",
+"label": "ACLS",
+"aliases": [
+"acls",
+"advanced cardiac life support",
+"advanced cardiovascular life support"
+]
+},
+{
+"id": "adobe xd",
+"label": "Adobe XD",
+"aliases": [
+"adobe xd"
+]
+},
+{
+"id": "agile",
+"label": "Agile",
+"aliases": [
+"agile",
+"kanban",
+"scrum",
+"sprint planning"
+]
+},
+{
+"id": "airflow",
+"label": "Airflow",
+"aliases": [
+"airflow",
+"apache airflow"
+]
+},
+{
+"id": "angular",
+"label": "Angular",
+"aliases": [
+"angular",
+"angularjs"
+]
+},
+{
+"id": "api design",
+"label": "API Design",
+"aliases": [
+"api design",
+"api development",
+"apis"
+]
+},
+{
+"id": "artificial intelligence",
+"label": "Artificial Intelligence",
+"aliases": [
+"ai",
+"artificial intelligence",
+"deep learning",
+"neural networks"
+]
+},
+{
+"id": "associate degree",
+"label": "Associate Degree",
+"aliases": [
+"aa",
+"as",
+"associate degree",
+"associate's",
+"associates"
+]
+},
+{
+"id": "associate degree in nursing",
+"label": "Associate Degree in Nursing",
+"aliases": [
+"adn",
+"associate degree in nursing"
+]
+},
+{
+"id": "attention to detail",
+"label": "Attention to Detail",
+"aliases": [
+"attention to detail",
+"detail oriented",
+"detail-oriented"
+]
+},
+{
+"id": "audit",
+"label": "Audit",
+"aliases": [
+"audit",
+"auditing",
+"internal audit"
+]
+},
+{
+"id": "automotive",
+"label": "Automotive",
+"aliases": [
+"auto repair",
+"automotive",
+"mechanic"
+]
+},
+{
+"id": "aws",
+"label": "AWS",
+"aliases": [
+"amazon web services",
+"aws",
+"ec2",
+"lambda",
+"s3"
+]
+},
+{
+"id": "azure",
+"label": "Azure",
+"aliases": [
+"azure",
+"microsoft azure"
+]
+},
+{
+"id": "b2b",
+"label": "B2B",
+"aliases": [
+"b2b",
+"business to business"
+]
+},
+{
+"id": "b2c",
+"label": "B2C",
+"aliases": [
+"b2c",
+"business to consumer"
+]
+},
+{
+"id": "bachelor of science in nursing",
+"label": "Bachelor of Science in Nursing",
+"aliases": [
+"bachelor of science in nursing",
+"bsn"
+]
+},
+{
+"id": "bachelor's degree",
+"label": "Bachelor's Degree",
+"aliases": [
+"4 year degree",
+"b.a.",
+"b.s.",
+"ba",
+"bachelor",
+"bachelor's",
+"bachelor's degree",
+"bachelors",
+"bs",
+"four-year degree",
+"undergraduate degree"
+]
+},
+{
+"id": "backend",
+"label": "Backend",
+"aliases": [
+"back end",
+"back-end",
+"backend",
+"server side"
+]
+},
+{
+"id": "benefits administration",
+"label": "Benefits Administration",
+"aliases": [
+"benefits",
+"benefits administration"
+]
+},
+{
+"id": "bls",
+"label": "BLS",
+"aliases": [
+"basic life support",
+"bls"
+]
+},
+{
+"id": "bookkeeping",
+"label": "Bookkeeping",
+"aliases": [
+"book keeper",
+"bookkeeper",
+"bookkeeping"
+]
+},
+{
+"id": "brand management",
+"label": "Brand Management",
+"aliases": [
+"brand management",
+"branding"
+]
+},
+{
+"id": "budgeting",
+"label": "Budgeting",
+"aliases": [
+"budget",
+"budgeting",
+"budgets"
+]
+},
+{
+"id": "business analysis",
+"label": "Business Analysis",
+"aliases": [
+"business analysis",
+"business analyst"
+]
+},
+{
+"id": "business development",
+"label": "Business Development",
+"aliases": [
+"bdev",
+"biz dev",
+"business development"
+]
+},
+{
+"id": "c#",
+"label": "C#",
+"aliases": [
+".net",
+"c sharp",
+"c#",
+"csharp",
+"dot net",
+"dotnet"
+]
+},
+{
+"id": "c++",
+"label": "C++",
+"aliases": [
+"c plus plus",
+"c++",
+"cpp"
+]
+},
+{
+"id": "calendar management",
+"label": "Calendar Management",
+"aliases": [
+"calendar",
+"calendar management",
+"scheduling"
+]
+},
+{
+"id": "care planning",
+"label": "Care Planning",
+"aliases": [
+"care plan",
+"care planning",
+"nursing care plan"
+]
+},
+{
+"id": "carpentry",
+"label": "Carpentry",
+"aliases": [
+"carpenter",
+"carpentry"
+]
+},
+{
+"id": "case management",
+"label": "Case Management",
+"aliases": [
+"case management",
+"case manager"
+]
+},
+{
+"id": "cdl",
+"label": "CDL",
+"aliases": [
+"cdl",
+"commercial driver's license",
+"commercial drivers license"
+]
+},
+{
+"id": "cerner",
+"label": "Cerner",
+"aliases": [
+"cerner"
+]
+},
+{
+"id": "channel sales",
+"label": "Channel Sales",
+"aliases": [
+"channel partners",
+"channel sales",
+"partner channel"
+]
+},
+{
+"id": "charting",
+"label": "Charting",
+"aliases": [
+"charting",
+"clinical documentation",
+"nursing documentation"
+]
+},
+{
+"id": "ci/cd",
+"label": "CI/CD",
+"aliases": [
+"ci/cd",
+"cicd",
+"continuous delivery",
+"continuous deployment",
+"continuous integration"
+]
+},
+{
+"id": "clinical experience",
+"label": "Clinical Experience",
+"aliases": [
+"clinical experience",
+"clinical practice",
+"clinical skills"
+]
+},
+{
+"id": "closing",
+"label": "Closing",
+"aliases": [
+"close deals",
+"closing",
+"deal closing"
+]
+},
+{
+"id": "cold calling",
+"label": "Cold Calling",
+"aliases": [
+"cold call",
+"cold calling",
+"cold outreach"
+]
+},
+{
+"id": "collaboration",
+"label": "Collaboration",
+"aliases": [
+"collaboration",
+"collaboration tools",
+"teamwork"
+]
+},
+{
+"id": "communication skills",
+"label": "Communication Skills",
+"aliases": [
+"communication",
+"communication skills",
+"verbal communication",
+"written communication"
+]
+},
+{
+"id": "compliance",
+"label": "Compliance",
+"aliases": [
+"compliance",
+"regulatory compliance"
+]
+},
+{
+"id": "confluence",
+"label": "Confluence",
+"aliases": [
+"confluence"
+]
+},
+{
+"id": "construction",
+"label": "Construction",
+"aliases": [
+"construction",
+"general contractor"
+]
+},
+{
+"id": "content marketing",
+"label": "Content Marketing",
+"aliases": [
+"content marketing",
+"content strategy",
+"copywriting"
+]
+},
+{
+"id": "contract negotiation",
+"label": "Contract Negotiation",
+"aliases": [
+"contract management",
+"contract negotiation",
+"contracts"
+]
+},
+{
+"id": "cpa",
+"label": "CPA",
+"aliases": [
+"certified public accountant",
+"cpa"
+]
+},
+{
+"id": "cpa license",
+"label": "CPA License",
+"aliases": [
+"cpa license"
+]
+},
+{
+"id": "cpr",
+"label": "CPR",
+"aliases": [
+"cardiopulmonary resuscitation",
+"cpr"
+]
+},
+{
+"id": "crm",
+"label": "CRM",
+"aliases": [
+"crm",
+"customer relationship management"
+]
+},
+{
+"id": "cross-functional",
+"label": "Cross-functional",
+"aliases": [
+"cross functional",
+"cross-functional",
+"crossfunctional"
+]
+},
+{
+"id": "css",
+"label": "CSS",
+"aliases": [
+"css",
+"css3",
+"less",
+"sass",
+"scss"
+]
+},
+{
+"id": "customer relationship",
+"label": "Customer Relationship",
+"aliases": [
+"client relationship",
+"customer relationship",
+"relationship management"
+]
+},
+{
+"id": "customer service",
+"label": "Customer Service",
+"aliases": [
+"call center",
+"client service",
+"contact center",
+"customer service",
+"customer support"
+]
+},
+{
+"id": "customer success",
+"label": "Customer Success",
+"aliases": [
+"csm",
+"customer success",
+"customer success manager"
+]
+},
+{
+"id": "data analysis",
+"label": "Data Analysis",
+"aliases": [
+"data analysis",
+"data analyst",
+"data analytics"
+]
+},
+{
+"id": "data entry",
+"label": "Data Entry",
+"aliases": [
+"data entry"
+]
+},
+{
+"id": "data pipelines",
+"label": "Data Pipelines",
+"aliases": [
+"data pipeline",
+"data pipelines",
+"elt",
+"etl"
+]
+},
+{
+"id": "data science",
+"label": "Data Science",
+"aliases": [
+"data science",
+"data scientist"
+]
+},
+{
+"id": "dermatology",
+"label": "Dermatology",
+"aliases": [
+"dermatologist",
+"dermatology"
+]
+},
+{
+"id": "design systems",
+"label": "Design Systems",
+"aliases": [
+"component library",
+"design system",
+"design systems"
+]
+},
+{
+"id": "devops",
+"label": "DevOps",
+"aliases": [
+"devops"
+]
+},
+{
+"id": "digital marketing",
+"label": "Digital Marketing",
+"aliases": [
+"digital marketing",
+"online marketing"
+]
+},
+{
+"id": "django",
+"label": "Django",
+"aliases": [
+"django"
+]
+},
+{
+"id": "docker",
+"label": "Docker",
+"aliases": [
+"containerization",
+"containers",
+"docker"
+]
+},
+{
+"id": "documentation",
+"label": "Documentation",
+"aliases": [
+"documentation",
+"record keeping",
+"recordkeeping"
+]
+},
+{
+"id": "driver's license",
+"label": "Driver's License",
+"aliases": [
+"driver's license",
+"drivers license",
+"valid driver's license"
+]
+},
+{
+"id": "ehr",
+"label": "EHR",
+"aliases": [
+"ehr",
+"electronic health record",
+"electronic health records",
+"electronic medical record",
+"emr"
+]
+},
+{
+"id": "electrician",
+"label": "Electrician",
+"aliases": [
+"electrical",
+"electrical work",
+"electrician"
+]
+},
+{
+"id": "email marketing",
+"label": "Email Marketing",
+"aliases": [
+"email marketing"
+]
+},
+{
+"id": "employee relations",
+"label": "Employee Relations",
+"aliases": [
+"employee relations"
+]
+},
+{
+"id": "english fluency",
+"label": "English Fluency",
+"aliases": [
+"english fluency",
+"english fluent",
+"fluent english"
+]
+},
+{
+"id": "enterprise sales",
+"label": "Enterprise Sales",
+"aliases": [
+"b2b sales",
+"enterprise accounts",
+"enterprise sales"
+]
+},
+{
+"id": "epic",
+"label": "Epic",
+"aliases": [
+"epic",
+"epic systems"
+]
+},
+{
+"id": "excel",
+"label": "Excel",
+"aliases": [
+"excel",
+"microsoft excel",
+"pivot table",
+"pivot tables",
+"spreadsheet",
+"spreadsheets",
+"vlookup"
+]
+},
+{
+"id": "expense reports",
+"label": "Expense Reports",
+"aliases": [
+"expense reporting",
+"expense reports",
+"expenses"
+]
+},
+{
+"id": "express",
+"label": "Express",
+"aliases": [
+"express",
+"expressjs"
+]
+},
+{
+"id": "figma",
+"label": "Figma",
+"aliases": [
+"figma"
+]
+},
+{
+"id": "financial analysis",
+"label": "Financial Analysis",
+"aliases": [
+"financial analysis",
+"financial analyst",
+"financial planning",
+"financial planning and analysis",
+"fp&a",
+"fpa"
+]
+},
+{
+"id": "financial modeling",
+"label": "Financial Modeling",
+"aliases": [
+"financial model",
+"financial modeling",
+"financial models"
+]
+},
+{
+"id": "flask",
+"label": "Flask",
+"aliases": [
+"flask"
+]
+},
+{
+"id": "forecasting",
+"label": "Forecasting",
+"aliases": [
+"financial forecast",
+"forecast",
+"forecasting"
+]
+},
+{
+"id": "forklift",
+"label": "Forklift",
+"aliases": [
+"forklift",
+"forklift certified"
+]
+},
+{
+"id": "frontend",
+"label": "Frontend",
+"aliases": [
+"client side",
+"front end",
+"front-end",
+"frontend"
+]
+},
+{
+"id": "full stack",
+"label": "Full Stack",
+"aliases": [
+"full stack",
+"full-stack",
+"fullstack"
+]
+},
+{
+"id": "fundraising",
+"label": "Fundraising",
+"aliases": [
+"development officer",
+"donor relations",
+"fundraising"
+]
+},
+{
+"id": "gaap",
+"label": "GAAP",
+"aliases": [
+"gaap",
+"generally accepted accounting principles"
+]
+},
+{
+"id": "git",
+"label": "Git",
+"aliases": [
+"bitbucket",
+"git",
+"github",
+"gitlab",
+"version control"
+]
+},
+{
+"id": "go",
+"label": "Go",
+"aliases": [
+"go",
+"golang"
+]
+},
+{
+"id": "google analytics",
+"label": "Google Analytics",
+"aliases": [
+"ga4",
+"google analytics"
+]
+},
+{
+"id": "google cloud",
+"label": "Google Cloud",
+"aliases": [
+"gcp",
+"google cloud",
+"google cloud platform"
+]
+},
+{
+"id": "grant writing",
+"label": "Grant Writing",
+"aliases": [
+"grant writing",
+"grants"
+]
+},
+{
+"id": "graphql",
+"label": "GraphQL",
+"aliases": [
+"graph ql",
+"graphql"
+]
+},
+{
+"id": "high school diploma",
+"label": "High School Diploma",
+"aliases": [
+"ged",
+"high school",
+"high school diploma"
+]
+},
+{
+"id": "hipaa",
+"label": "HIPAA",
+"aliases": [
+"hipaa",
+"hipaa compliance",
+"patient privacy"
+]
+},
+{
+"id": "html",
+"label": "HTML",
+"aliases": [
+"html",
+"html5"
+]
+},
+{
+"id": "hubspot",
+"label": "HubSpot",
+"aliases": [
+"hubspot"
+]
+},
+{
+"id": "human resources",
+"label": "Human Resources",
+"aliases": [
+"hr",
+"human resources",
+"people operations",
+"people ops"
+]
+},
+{
+"id": "hvac",
+"label": "HVAC",
+"aliases": [
+"heating ventilation and air conditioning",
+"hvac"
+]
+},
+{
+"id": "inventory management",
+"label": "Inventory Management",
+"aliases": [
+"inventory",
+"inventory management",
+"warehouse",
+"warehousing"
+]
+},
+{
+"id": "java",
+"label": "Java",
+"aliases": [
+"java"
+]
+},
+{
+"id": "javascript",
+"label": "JavaScript",
+"aliases": [
+"ecmascript",
+"java script",
+"javascript",
+"js"
+]
+},
+{
+"id": "jira",
+"label": "Jira",
+"aliases": [
+"atlassian",
+"jira"
+]
+},
+{
+"id": "kafka",
+"label": "Kafka",
+"aliases": [
+"apache kafka",
+"kafka"
+]
+},
+{
+"id": "kotlin",
+"label": "Kotlin",
+"aliases": [
+"kotlin"
+]
+},
+{
+"id": "kubernetes",
+"label": "Kubernetes",
+"aliases": [
+"k8s",
+"kubernetes"
+]
+},
+{
+"id": "leadership",
+"label": "Leadership",
+"aliases": [
+"leadership",
+"people management",
+"people manager",
+"team leadership"
+]
+},
+{
+"id": "legal research",
+"label": "Legal Research",
+"aliases": [
+"legal research"
+]
+},
+{
+"id": "licensed practical nurse",
+"label": "Licensed Practical Nurse",
+"aliases": [
+"licensed practical nurse",
+"lpn",
+"lvn"
+]
+},
+{
+"id": "linux",
+"label": "Linux",
+"aliases": [
+"bash",
+"linux",
+"unix"
+]
+},
+{
+"id": "logistics",
+"label": "Logistics",
+"aliases": [
+"logistics",
+"supply chain",
+"supply chain management"
+]
+},
+{
+"id": "machine learning",
+"label": "Machine Learning",
+"aliases": [
+"machine learning",
+"machine-learning",
+"ml"
+]
+},
+{
+"id": "marketing campaigns",
+"label": "Marketing Campaigns",
+"aliases": [
+"campaign management",
+"campaigns",
+"marketing campaigns"
+]
+},
+{
+"id": "master's degree",
+"label": "Master's Degree",
+"aliases": [
+"graduate degree",
+"m.a.",
+"m.s.",
+"ma",
+"master",
+"master's",
+"master's degree",
+"masters",
+"mba",
+"ms"
+]
+},
+{
+"id": "medication administration",
+"label": "Medication Administration",
+"aliases": [
+"med administration",
+"medication administration",
+"medication management"
+]
+},
+{
+"id": "mentoring",
+"label": "Mentoring",
+"aliases": [
+"coaching",
+"mentoring",
+"mentorship"
+]
+},
+{
+"id": "microservices",
+"label": "Microservices",
+"aliases": [
+"micro services",
+"microservice",
+"microservices"
+]
+},
+{
+"id": "microsoft office",
+"label": "Microsoft Office",
+"aliases": [
+"microsoft 365",
+"microsoft office",
+"ms office",
+"office 365",
+"outlook",
+"powerpoint",
+"word"
+]
+},
+{
+"id": "mobile development",
+"label": "Mobile Development",
+"aliases": [
+"android",
+"flutter",
+"ios",
+"mobile development",
+"react native"
+]
+},
+{
+"id": "multitasking",
+"label": "Multitasking",
+"aliases": [
+"multi-tasking",
+"multitasking"
+]
+},
+{
+"id": "negotiation",
+"label": "Negotiation",
+"aliases": [
+"negotiated",
+"negotiating",
+"negotiation"
+]
+},
+{
+"id": "networking",
+"label": "Networking",
+"aliases": [
+"dns",
+"http",
+"networking",
+"tcp/ip"
+]
+},
+{
+"id": "next.js",
+"label": "Next.js",
+"aliases": [
+"next.js",
+"nextjs"
+]
+},
+{
+"id": "node.js",
+"label": "Node.js",
+"aliases": [
+"node",
+"node js",
+"node.js",
+"nodejs"
+]
+},
+{
+"id": "nosql",
+"label": "NoSQL",
+"aliases": [
+"cassandra",
+"dynamodb",
+"mongo",
+"mongodb",
+"nosql",
+"redis"
+]
+},
+{
+"id": "numpy",
+"label": "NumPy",
+"aliases": [
+"numpy"
+]
+},
+{
+"id": "office administration",
+"label": "Office Administration",
+"aliases": [
+"admin assistant",
+"administrative",
+"administrative assistant",
+"office administration",
+"office manager"
+]
+},
+{
+"id": "onboarding",
+"label": "Onboarding",
+"aliases": [
+"employee onboarding",
+"onboarding"
+]
+},
+{
+"id": "organization",
+"label": "Organization",
+"aliases": [
+"organization",
+"organizational skills"
+]
+},
+{
+"id": "osha",
+"label": "OSHA",
+"aliases": [
+"occupational safety",
+"osha",
+"osha 10",
+"osha 30"
+]
+},
+{
+"id": "pals",
+"label": "PALS",
+"aliases": [
+"pals",
+"pediatric advanced life support"
+]
+},
+{
+"id": "pandas",
+"label": "Pandas",
+"aliases": [
+"pandas"
+]
+},
+{
+"id": "partnerships",
+"label": "Partnerships",
+"aliases": [
+"corporate partnerships",
+"partnerships",
+"strategic partnerships"
+]
+},
+{
+"id": "patient care",
+"label": "Patient Care",
+"aliases": [
+"bedside care",
+"direct patient care",
+"patient assessment",
+"patient care"
+]
+},
+{
+"id": "payroll",
+"label": "Payroll",
+"aliases": [
+"payroll",
+"payroll processing",
+"payroll tax"
+]
+},
+{
+"id": "payroll administration",
+"label": "Payroll Administration",
+"aliases": [
+"payroll administration"
+]
+},
+{
+"id": "phd",
+"label": "PhD",
+"aliases": [
+"doctoral",
+"doctorate",
+"ph.d",
+"ph.d.",
+"phd"
+]
+},
+{
+"id": "phlebotomy",
+"label": "Phlebotomy",
+"aliases": [
+"phlebotomy"
+]
+},
+{
+"id": "php",
+"label": "PHP",
+"aliases": [
+"php"
+]
+},
+{
+"id": "pipeline management",
+"label": "Pipeline Management",
+"aliases": [
+"pipeline",
+"pipeline management",
+"sales pipeline"
+]
+},
+{
+"id": "plc",
+"label": "PLC",
+"aliases": [
+"plc",
+"programmable logic controller"
+]
+},
+{
+"id": "plumbing",
+"label": "Plumbing",
+"aliases": [
+"plumber",
+"plumbing"
+]
+},
+{
+"id": "pmp",
+"label": "PMP",
+"aliases": [
+"pmp",
+"project management professional"
+]
+},
+{
+"id": "presentations",
+"label": "Presentations",
+"aliases": [
+"pitch",
+"pitching",
+"presentation skills",
+"presentations"
+]
+},
+{
+"id": "preventive maintenance",
+"label": "Preventive Maintenance",
+"aliases": [
+"pm",
+"preventative maintenance",
+"preventive maintenance"
+]
+},
+{
+"id": "problem solving",
+"label": "Problem Solving",
+"aliases": [
+"problem solving",
+"problem-solving"
+]
+},
+{
+"id": "product management",
+"label": "Product Management",
+"aliases": [
+"product management",
+"product manager",
+"product owner"
+]
+},
+{
+"id": "program management",
+"label": "Program Management",
+"aliases": [
+"program management",
+"program manager"
+]
+},
+{
+"id": "project management",
+"label": "Project Management",
+"aliases": [
+"pmp",
+"project management",
+"project manager"
+]
+},
+{
+"id": "prospecting",
+"label": "Prospecting",
+"aliases": [
+"lead gen",
+"lead generation",
+"outbound",
+"prospecting"
+]
+},
+{
+"id": "prototyping",
+"label": "Prototyping",
+"aliases": [
+"prototype",
+"prototypes",
+"prototyping"
+]
+},
+{
+"id": "public relations",
+"label": "Public Relations",
+"aliases": [
+"communications",
+"media relations",
+"pr",
+"public relations"
+]
+},
+{
+"id": "public speaking",
+"label": "Public Speaking",
+"aliases": [
+"presentation",
+"public speaking"
+]
+},
+{
+"id": "python",
+"label": "Python",
+"aliases": [
+"python",
+"python 3",
+"python3"
+]
+},
+{
+"id": "pytorch",
+"label": "PyTorch",
+"aliases": [
+"pytorch"
+]
+},
+{
+"id": "quality control",
+"label": "Quality Control",
+"aliases": [
+"qc",
+"quality control",
+"quality inspection"
+]
+},
+{
+"id": "quickbooks",
+"label": "QuickBooks",
+"aliases": [
+"quick books",
+"quickbooks"
+]
+},
+{
+"id": "quota",
+"label": "Quota",
+"aliases": [
+"quota",
+"quota attainment",
+"quota carrying",
+"sales quota"
+]
+},
+{
+"id": "r",
+"label": "R",
+"aliases": [
+"r",
+"r language"
+]
+},
+{
+"id": "react",
+"label": "React",
+"aliases": [
+"react",
+"react.js",
+"reactjs"
+]
+},
+{
+"id": "reconciliation",
+"label": "Reconciliation",
+"aliases": [
+"bank reconciliation",
+"reconcile",
+"reconciliation",
+"reconciliations"
+]
+},
+{
+"id": "recruiting",
+"label": "Recruiting",
+"aliases": [
+"recruiter",
+"recruiting",
+"sourcing",
+"talent acquisition"
+]
+},
+{
+"id": "registered nurse",
+"label": "Registered Nurse",
+"aliases": [
+"nursing",
+"registered nurse",
+"registered nursing",
+"rn",
+"staff nurse"
+]
+},
+{
+"id": "research",
+"label": "Research",
+"aliases": [
+"academic research",
+"research",
+"research design"
+]
+},
+{
+"id": "rest",
+"label": "REST",
+"aliases": [
+"rest",
+"rest api",
+"restful",
+"restful api"
+]
+},
+{
+"id": "revenue growth",
+"label": "Revenue Growth",
+"aliases": [
+"book of business",
+"revenue",
+"revenue growth"
+]
+},
+{
+"id": "rn license",
+"label": "RN License",
+"aliases": [
+"nursing license",
+"registered nurse license",
+"rn license",
+"rn licensure"
+]
+},
+{
+"id": "ruby",
+"label": "Ruby",
+"aliases": [
+"rails",
+"ruby",
+"ruby on rails"
+]
+},
+{
+"id": "rust",
+"label": "Rust",
+"aliases": [
+"rust"
+]
+},
+{
+"id": "saas",
+"label": "SaaS",
+"aliases": [
+"saas",
+"software as a service"
+]
+},
+{
+"id": "sales",
+"label": "Sales",
+"aliases": [
+"sales",
+"sales rep",
+"sales representative",
+"salesperson",
+"selling"
+]
+},
+{
+"id": "salesforce",
+"label": "Salesforce",
+"aliases": [
+"salesforce",
+"sfdc"
+]
+},
+{
+"id": "sap",
+"label": "SAP",
+"aliases": [
+"sap"
+]
+},
+{
+"id": "scala",
+"label": "Scala",
+"aliases": [
+"scala"
+]
+},
+{
+"id": "security",
+"label": "Security",
+"aliases": [
+"application security",
+"cybersecurity",
+"information security",
+"infosec",
+"security"
+]
+},
+{
+"id": "sem",
+"label": "SEM",
+"aliases": [
+"pay per click",
+"ppc",
+"search engine marketing",
+"sem"
+]
+},
+{
+"id": "seo",
+"label": "SEO",
+"aliases": [
+"search engine optimization",
+"seo"
+]
+},
+{
+"id": "servicenow",
+"label": "ServiceNow",
+"aliases": [
+"servicenow"
+]
+},
+{
+"id": "shipping and receiving",
+"label": "Shipping and Receiving",
+"aliases": [
+"receiving",
+"shipping",
+"shipping and receiving"
+]
+},
+{
+"id": "sketch",
+"label": "Sketch",
+"aliases": [
+"sketch"
+]
+},
+{
+"id": "social media",
+"label": "Social Media",
+"aliases": [
+"social media",
+"social media management",
+"social media marketing"
+]
+},
+{
+"id": "software engineering",
+"label": "Software Engineering",
+"aliases": [
+"software developer",
+"software development",
+"software engineer",
+"software engineering"
+]
+},
+{
+"id": "spanish",
+"label": "Spanish",
+"aliases": [
+"bilingual spanish",
+"spanish"
+]
+},
+{
+"id": "spark",
+"label": "Spark",
+"aliases": [
+"apache spark",
+"pyspark",
+"spark"
+]
+},
+{
+"id": "spring",
+"label": "Spring",
+"aliases": [
+"spring",
+"spring boot",
+"springboot"
+]
+},
+{
+"id": "sql",
+"label": "SQL",
+"aliases": [
+"mysql",
+"pl/sql",
+"plsql",
+"postgres",
+"postgresql",
+"sql",
+"t-sql",
+"tsql"
+]
+},
+{
+"id": "stakeholder management",
+"label": "Stakeholder Management",
+"aliases": [
+"stakeholder",
+"stakeholder management",
+"stakeholders"
+]
+},
+{
+"id": "swift",
+"label": "Swift",
+"aliases": [
+"swift"
+]
+},
+{
+"id": "systems analysis",
+"label": "Systems Analysis",
+"aliases": [
+"systems analysis",
+"systems analyst"
+]
+},
+{
+"id": "tax",
+"label": "Tax",
+"aliases": [
+"tax",
+"tax compliance",
+"taxation"
+]
+},
+{
+"id": "teaching",
+"label": "Teaching",
+"aliases": [
+"curriculum",
+"instruction",
+"lesson planning",
+"teaching"
+]
+},
+{
+"id": "technical writing",
+"label": "Technical Writing",
+"aliases": [
+"documentation",
+"technical writing"
+]
+},
+{
+"id": "telehealth",
+"label": "Telehealth",
+"aliases": [
+"telehealth",
+"telemedicine"
+]
+},
+{
+"id": "tensorflow",
+"label": "TensorFlow",
+"aliases": [
+"tensorflow"
+]
+},
+{
+"id": "terraform",
+"label": "Terraform",
+"aliases": [
+"iac",
+"infrastructure as code",
+"terraform"
+]
+},
+{
+"id": "territory management",
+"label": "Territory Management",
+"aliases": [
+"territory",
+"territory management"
+]
+},
+{
+"id": "testing",
+"label": "Testing",
+"aliases": [
+"automation testing",
+"cypress",
+"jest",
+"qa",
+"quality assurance",
+"selenium",
+"test automation",
+"testing",
+"unit testing"
+]
+},
+{
+"id": "time management",
+"label": "Time Management",
+"aliases": [
+"time management"
+]
+},
+{
+"id": "training",
+"label": "Training",
+"aliases": [
+"facilitation",
+"training",
+"workshops"
+]
+},
+{
+"id": "triage",
+"label": "Triage",
+"aliases": [
+"triage"
+]
+},
+{
+"id": "typescript",
+"label": "TypeScript",
+"aliases": [
+"ts",
+"typescript"
+]
+},
+{
+"id": "ui design",
+"label": "UI Design",
+"aliases": [
+"ui",
+"ui design",
+"user interface",
+"visual design"
+]
+},
+{
+"id": "ux design",
+"label": "UX Design",
+"aliases": [
+"user experience",
+"user research",
+"ux",
+"ux design"
+]
+},
+{
+"id": "vue",
+"label": "Vue",
+"aliases": [
+"vue",
+"vue.js",
+"vuejs"
+]
+},
+{
+"id": "welding",
+"label": "Welding",
+"aliases": [
+"welder",
+"welding"
+]
+},
+{
+"id": "workday",
+"label": "Workday",
+"aliases": [
+"workday"
+]
+},
+{
+"id": "writing",
+"label": "Writing",
+"aliases": [
+"business writing",
+"technical writing",
+"writing"
+]
+}
+]
